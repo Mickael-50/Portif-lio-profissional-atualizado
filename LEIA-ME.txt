@@ -1,0 +1,11 @@
+PORTFÓLIO MICKAEL FIQUENE — PRONTO PARA NETLIFY
+
+Publicação rápida:
+1. Extraia PortfolioMickaelNetlify.zip em uma pasta.
+2. Abra https://app.netlify.com/drop.
+3. Arraste a pasta extraída para a área de envio da Netlify.
+4. Aguarde o endereço público do site.
+
+O arquivo index.html e a pasta assets precisam permanecer juntos. A pasta assets contém a foto e o vídeo de demonstração da Clínica-Escola CEUMA.
+
+O site é estático e não precisa instalar dependências ou rodar um comando de build para ser publicado.
