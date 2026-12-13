@@ -1,10 +1,10 @@
-PORTFÓLIO MICKAEL FIQUENE — RODANDO COM NETLIFY
+PORTFÓLIO MICKAEL FIQUENE — RODANDO COM VERCEL
 
 Acesso pelo navegador:
-https://warm-dolphin-819ca2.netlify.app/
+https://mickaelfiqueneportifolio.vercel.app/
 
 Colocando o link acima no navegador você pode acessar meu portifólio profissional e explorar minhas informações e contato por lá.
 
-O arquivo index.html e a pasta assets permanecem juntos. A pasta assets contém a foto e o vídeo de demonstração da Clínica-Escola CEUMA.
+O arquivo index.html e a pasta assets permanecem juntos. A pasta assets contém a foto e o vídeo de demonstrações de alguns projetos.
 
 O site é estático e não precisou instalar dependências ou rodar um comando de build para ser publicado.
