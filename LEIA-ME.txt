@@ -1,10 +1,11 @@
-PORTFÓLIO MICKAEL FIQUENE — RODANDO COM VERCEL
+PORTFÓLIO MICKAEL FIQUENE — REACT + TAILWIND CSS + VITE
 
-Acesso pelo navegador:
-https://mickaelfiqueneportifolio.vercel.app/
+O portfólio foi convertido para React. O conteúdo, o visual, o seletor PT/EN, a foto e o vídeo foram preservados. O CSS continua sendo compilado com Tailwind CSS, e o Vite gera a versão pronta para hospedagem.
 
-Colocando o link acima no navegador você pode acessar meu portifólio profissional e explorar minhas informações e contato por lá.
+Para trabalhar localmente:
+1. Abra um terminal nesta pasta.
+2. Execute npm install.
+3. Execute npm run dev para abrir a versão de desenvolvimento.
+4. Execute npm run build para gerar a pasta dist.
 
-O arquivo index.html e a pasta assets permanecem juntos. A pasta assets contém a foto e o vídeo de demonstrações de alguns projetos.
-
-O site é estático e não precisou instalar dependências ou rodar um comando de build para ser publicado.
+O arquivo vercel.json já configura o comando de build e a pasta dist para a Vercel.

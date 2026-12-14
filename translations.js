@@ -1,0 +1,128 @@
+export const englishText = {
+  'Portfólio interativo': 'Interactive portfolio',
+  'Buscar Mickael Fiquene no LinkedIn': 'Find Mickael Fiquene on LinkedIn',
+  'Portfólio profissional': 'Professional portfolio',
+  'Aplicativos do portfólio': 'Portfolio apps',
+  APLICATIVOS: 'APPS',
+  'Retrato de Mickael Fiquene': 'Portrait of Mickael Fiquene',
+  'Perfil profissional': 'Professional profile',
+  'Sobre mim': 'About me',
+  Projetos: 'Projects',
+  Experiência: 'Experience',
+  Formação: 'Education',
+  Contato: 'Contact',
+  'Sistema ativo': 'System online',
+  'Conheça meus projetos e minha trajetória.': 'Explore my projects and background.',
+  'Área de trabalho': 'Desktop',
+  Início: 'Home',
+  'Página inicial': 'Home page',
+  'Tecnologia com visão multidisciplinar': 'Technology with a multidisciplinary perspective',
+  'Olá, eu sou': 'Hi, I’m',
+  'Estudante de Engenharia de Computação, com experiência em liderança, gestão de equipes e criação de projetos que conectam diferentes áreas.':
+    'A Computer Engineering student with experience in leadership, team management, and projects that bring different fields together.',
+  'Explorar projetos': 'Explore projects',
+  'Conhecer minha trajetória': 'Get to know my background',
+  'Foto de Mickael Fiquene em uma rua arborizada': 'Photo of Mickael Fiquene on a tree-lined street',
+  'Um pouco sobre mim': 'A little about me',
+  PERFIL: 'PROFILE',
+  'Gosto de reunir pessoas, ideias e conhecimentos diferentes para tirar projetos do papel. Minha atuação combina organização, comunicação e curiosidade por tecnologia.':
+    'I enjoy bringing people, ideas, and different fields of knowledge together to turn projects into reality. I combine organization, communication, and curiosity about technology.',
+  Liderança: 'Leadership',
+  'Gestão de equipes': 'Team management',
+  Interdisciplinaridade: 'Interdisciplinary thinking',
+  'Projeto em destaque': 'Featured project',
+  DEMONSTRAÇÃO: 'DEMO',
+  'Clínica-Escola CEUMA': 'CEUMA Teaching Clinic',
+  'Projeto de site para a Clínica-Escola CEUMA, com demonstração em vídeo da experiência e das telas.':
+    'A website project for the CEUMA Teaching Clinic, with a video walkthrough of its interface and experience.',
+  'Abrir projeto': 'View project',
+  'Resumo profissional': 'Professional summary',
+  Graduação: 'Degree',
+  'Engenharia de Computação': 'Computer Engineering',
+  'Em andamento · desde 2025': 'In progress · since 2025',
+  'Forma de trabalhar': 'How I work',
+  'Liderança colaborativa': 'Collaborative leadership',
+  'Organização e gestão de equipes': 'Organization and team management',
+  Interesses: 'Interests',
+  'Tecnologia e produto': 'Technology and product',
+  'Soluções conectadas a pessoas': 'Solutions built around people',
+  '© 2026 Mickael Fiquene · Portfólio profissional': '© 2026 Mickael Fiquene · Professional portfolio',
+  'Fechar janela': 'Close window',
+  'Minimizar janela': 'Minimize window',
+  'Voltar ao início': 'Return home',
+  'Janela do portfólio': 'Portfolio window',
+  Atalhos: 'Shortcuts',
+  'Abrir Sobre mim': 'Open About me',
+  'Abrir Projetos': 'Open Projects',
+  'Abrir Experiência': 'Open Experience',
+  'Abrir Formação': 'Open Education',
+  'Abrir Contato': 'Open Contact',
+  Idioma: 'Language',
+  Português: 'Portuguese',
+  Inglês: 'English',
+  'Prazer, Mickael.': 'Nice to meet you, I’m Mickael.',
+  'Sou estudante de Engenharia de Computação e gosto de transformar ideias em experiências úteis. Trabalho com iniciativa, escuta e colaboração entre áreas.':
+    'I’m a Computer Engineering student who enjoys turning ideas into useful experiences. I bring initiative, listen closely, and collaborate across fields.',
+  'Como eu contribuo': 'How I contribute',
+  'Tenho experiência em liderança e gestão de equipes, organizando atividades, alinhando pessoas e acompanhando entregas. Valorizo comunicação clara e responsabilidade compartilhada.':
+    'I have experience leading and managing teams, organizing tasks, aligning people, and tracking deliverables. I value clear communication and shared responsibility.',
+  'Visão multidisciplinar': 'Multidisciplinary perspective',
+  'Tenho flexibilidade para unir conhecimentos de diferentes áreas de estudo e considerar o contexto das pessoas ao desenvolver soluções e projetos.':
+    'I’m flexible in bringing together knowledge from different fields of study and considering people’s needs when developing solutions and projects.',
+  'Direção profissional': 'Career focus',
+  'Meu foco principal está em tecnologia, desenvolvimento de projetos e colaboração com equipes. Também busco ampliar minha visão de negócios e serviços.':
+    'My main focus is technology, project development, and teamwork. I’m also expanding my understanding of business and services.',
+  'Interesse complementar': 'Additional training',
+  'Estou em formação para obter liberação para atuar como corretor de imóveis. Essa formação é complementar e não representa minha área profissional principal.':
+    'I’m completing training to qualify as a real estate broker. This is additional training, not my primary career path.',
+  'Ideias e produtos em que participei, reunindo tecnologia, organização e colaboração.':
+    'Projects and products I’ve contributed to, combining technology, organization, and collaboration.',
+  Demonstração: 'Demo',
+  'Site para apresentar a Clínica-Escola e facilitar a consulta de informações por pacientes. O vídeo mostra a navegação e a interface desenvolvida para o projeto.':
+    'A website for the CEUMA Teaching Clinic, designed to help patients find information. The video shows the site navigation and interface.',
+  'Vídeo de demonstração do site da Clínica-Escola CEUMA': 'Demo video of the CEUMA Teaching Clinic website',
+  'Seu navegador não suporta reprodução de vídeo.': 'Your browser does not support video playback.',
+  'Demonstração do site · Use os controles para assistir ao vídeo.':
+    'Website demo · Use the controls to play the video.',
+  'Projeto de site · Clínica-Escola do CEUMA': 'Website project · CEUMA Teaching Clinic',
+  Projeto: 'Project',
+  'Plataforma digital de notícias, anteriormente chamada Barsa, com foco em organizar publicações e facilitar o acesso a conteúdo local.':
+    'A digital news platform, formerly called Barsa, focused on organizing posts and making local content easier to find.',
+  'Aplicativo para apoiar passageiros no acesso a informações sobre rotas, horários e avisos das travessias no Maranhão.':
+    'An app that helps passengers find route information, schedules, and ferry service updates in Maranhão.',
+  'Produto digital · Mobilidade e informação': 'Digital product · Mobility and information',
+  'Em desenvolvimento': 'In development',
+  'Projeto de colaboração digital do qual participo como cofundador, em construção com foco em aproximar equipes e organizar atividades.':
+    'A digital collaboration project I co-founded, currently in development to help teams connect and organize their work.',
+  'Produto digital · Cofundador': 'Digital product · Co-founder',
+  'Experiência e atuação': 'Experience and leadership',
+  'Minha trajetória é construída em projetos, colaboração e responsabilidades assumidas em grupo.':
+    'My experience is shaped by projects, collaboration, and shared responsibilities.',
+  'Liderança e gestão de equipes': 'Leadership and team management',
+  'Experiência em projetos e atividades colaborativas': 'Experience across collaborative projects and activities',
+  'Organização de tarefas, alinhamento de equipe e acompanhamento de objetivos, buscando manter o trabalho claro e colaborativo.':
+    'I organize tasks, align teams, and track goals to keep work clear and collaborative.',
+  'Desenvolvimento de projetos digitais': 'Digital project development',
+  'Projetos de tecnologia, produto e comunicação': 'Technology, product, and communication projects',
+  'Participação em iniciativas com diferentes propósitos — de plataformas de conteúdo e mobilidade a soluções de colaboração e serviços.':
+    'I’ve contributed to initiatives ranging from content and mobility platforms to collaboration and service solutions.',
+  'Articulação entre áreas': 'Working across fields',
+  'Abordagem multidisciplinar': 'Multidisciplinary approach',
+  'Flexibilidade para aprender, conectar conhecimentos de diferentes áreas e colaborar com pessoas com experiências e perspectivas diversas.':
+    'I’m flexible in learning, connecting knowledge across fields, and working with people who bring different experiences and perspectives.',
+  'Formação acadêmica em andamento e aprendizado complementar para ampliar minha atuação.':
+    'Ongoing academic and additional training to broaden my experience.',
+  'Em andamento · início em 2025': 'In progress · started in 2025',
+  'Graduação em curso, com formação voltada a fundamentos de computação, engenharia e desenvolvimento de soluções tecnológicas.':
+    'Undergraduate studies focused on computing and engineering fundamentals and the development of technology solutions.',
+  'Formação para corretor de imóveis': 'Real estate broker training',
+  'Em andamento': 'In progress',
+  'Curso para obter liberação para atuar como corretor de imóveis. Formação complementar, sem intenção de seguir essa área como carreira principal.':
+    'Training toward authorization to work as a real estate broker. This is complementary training, not my intended primary career.',
+  'Vamos conversar?': 'Let’s talk',
+  'Entre em contato ou acompanhe meu trabalho nos canais abaixo.':
+    'Get in touch or follow my work through the links below.',
+  'E-mail': 'Email',
+  'Abrir busca de pessoas no LinkedIn': 'Search for me on LinkedIn',
+  'Abrir perfil no Instagram': 'Open Instagram profile',
+};
